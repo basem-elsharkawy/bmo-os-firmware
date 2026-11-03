@@ -139,6 +139,9 @@ static bool remoteRequest(const char *method, const String &path, const String &
   http.addHeader("X-BMO-Signature", signature);
   http.addHeader("X-BMO-Firmware", BMO_OS_VERSION);
   http.addHeader("Content-Type", "application/json");
+  // workers.dev blocks anonymous client signatures (CF 1010). A stable,
+  // descriptive device user agent is required for the authenticated poll.
+  http.addHeader("User-Agent", "BMO-ESP32C3/2.1");
   const int code = String(method) == "POST" ? http.POST(body) : http.GET();
   if (response && code > 0) *response = http.getString();
   http.end();
