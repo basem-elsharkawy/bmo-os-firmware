@@ -1,0 +1,12 @@
+# Local Arduino build artifacts and diagnostics.
+build/
+*.bin
+*.elf
+*.map
+debug.log
+
+# Editor and operating-system state.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,118 @@
+{
+  "package": "Bmo V1 ESP32-C3 Super Mini port",
+  "generated_at": "2026-08-22",
+  "firmware_version_string": "1.0.0-C3",
+  "targeted_clang_cpp_syntax": "PASS",
+  "web_javascript_syntax": "PASS",
+  "full_arduino_esp32_compile": "NOT AVAILABLE IN THIS ENVIRONMENT",
+  "checks": {
+    "structural_delimiters": {
+      "status": "PASS",
+      "detail": "balanced"
+    },
+    "local_includes": {
+      "status": "PASS",
+      "detail": "all present"
+    },
+    "web_gzip_roundtrip": {
+      "status": "PASS",
+      "detail": "exact"
+    },
+    "deprecated_labels_and_ota": {
+      "status": "PASS",
+      "detail": "clean"
+    },
+    "web_requirements": {
+      "status": "PASS",
+      "detail": [
+        "settings name 10",
+        "setup name 10",
+        "hidden WiFi",
+        "SSID escape",
+        "nearest neighbor",
+        "scratch naming",
+        "all time reset stat",
+        "reset all copy",
+        "portal activity hooks"
+      ]
+    },
+    "focus_nonblocking": {
+      "status": "PASS",
+      "detail": {
+        "only_delay_lines": [],
+        "purpose": "none"
+      }
+    },
+    "break_assets": {
+      "status": "PASS",
+      "detail": "10/16/16"
+    },
+    "locked_medals": {
+      "status": "PASS",
+      "detail": "all hollow/distinct"
+    },
+    "achievement_assets": {
+      "status": "PASS",
+      "detail": {
+        "sets": 16,
+        "frames": 512,
+        "compressed_bytes": 59765,
+        "raw_bytes": 524288
+      }
+    },
+    "focus_logic": {
+      "status": "PASS",
+      "detail": [
+        "daily thresholds",
+        "weekly thresholds",
+        "streak thresholds",
+        "25m streak",
+        "priority",
+        "session >=60",
+        "timer blink 2s",
+        "Break up",
+        "tap 280"
+      ]
+    },
+    "manual_date_edges": {
+      "status": "PASS",
+      "detail": "leap/month limits"
+    },
+    "device_id": {
+      "status": "PASS",
+      "detail": "4-hex + Bmo-XXXX + separate factory namespace"
+    },
+    "hybrid_time": {
+      "status": "PASS",
+      "detail": "trusted gating + pending reconciliation"
+    },
+    "wifi_portal": {
+      "status": "PASS",
+      "detail": "priority/scoping/captive/timeout"
+    },
+    "weather": {
+      "status": "PASS",
+      "detail": "async + freshness"
+    },
+    "legacy_cleanup": {
+      "status": "PASS",
+      "detail": "duplicate legacy modes removed; slim runtime focus assets"
+    },
+    "source_asset_footprint": {
+      "status": "PASS",
+      "detail": {
+        "hex_literal_data_bytes": 602546,
+        "approx_KiB": 588.4,
+        "note": "source data estimate, not linked binary size"
+      }
+    }
+  },
+  "target_hardware": "ESP32-C3 Super Mini",
+  "pin_map": {
+    "oled_sda": 0,
+    "oled_scl": 1,
+    "touch": 10,
+    "oled_i2c_address": "0x3C"
+  },
+  "c3_port_review": "PASS (static/source review only; hardware validation required)"
+}
